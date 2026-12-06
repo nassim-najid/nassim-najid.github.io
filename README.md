@@ -3,7 +3,8 @@
 **Computer Engineering student | Data Science & Artificial Intelligence**
 
 [View the live portfolio](https://nassim-najid.github.io/) |
-[Download my CV](https://nassim-najid.github.io/cv/Nassim_Najid_CV.pdf)
+[English CV](https://nassim-najid.github.io/cv/Nassim_Najid_Resume.pdf) |
+[French CV](https://nassim-najid.github.io/cv/Nassim_Najid_CV.pdf)
 
 ## About
 
