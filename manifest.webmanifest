@@ -1,0 +1,16 @@
+{
+  "name": "Nassim NAJID — Data Science & AI Portfolio",
+  "short_name": "Nassim NAJID",
+  "description": "Portfolio of Nassim NAJID, Computer Engineering student specializing in Data Science and Artificial Intelligence.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
