@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#07090d" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      const storedTheme = localStorage.getItem("portfolio-theme");
+      const theme =
+        storedTheme === "light" || storedTheme === "dark"
+          ? storedTheme
+          : window.matchMedia("(prefers-color-scheme: light)").matches
+            ? "light"
+            : "dark";
+      document.documentElement.dataset.theme = theme;
+    </script>
 
     <title>Nassim NAJID — Data Science & AI Portfolio</title>
     <meta
@@ -70,8 +81,8 @@
         ]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-CuIUUl5E.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C7nV3reS.css">
+    <script type="module" crossorigin src="/assets/index-wH738WKe.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CtcQnBkf.css">
   </head>
   <body>
     <div id="root"></div>
